@@ -1,161 +1,94 @@
-.huseyinfiliz-modern-footer-Page .ExtensionPage-body {
-  .SettingsPage {
-    padding: 20px;
-    max-width: 1400px;
-    margin: 0 auto;
-    
-    .SettingsPage-menu {
-      background: fade(#667c99, 10%);
-      border-radius: 10px;
-      padding: 4px;
-      margin-bottom: 20px;
-      
-      ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        
-        li {
-          flex: 1 1 auto;
-          min-width: 100px;
-          
-          button {
-            width: 100%;
-            background: transparent;
-            color: var(--muted-color);
-            padding: 10px 16px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: 600;
-            transition: all 180ms cubic-bezier(0.4, 0, 0.2, 1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            white-space: nowrap;
-            
-            &:hover {
-              color: var(--text-color);
-              background: var(--body-bg);
-            }
-            
-            &.active {
-              color: #4d698e;
-              background: var(--body-bg);
-              box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-              font-weight: 700;
-            }
-          }
-        }
-      }
-    }
-    
-    .SettingsPage-content {
-      background: var(--body-bg);
-      border-radius: 12px;
-      padding: 15px;
-      border: 1px solid var(--muted-color);
-      
-      .container {
-        padding: 0;
-		width: auto;
-      }
-      
-      .FieldSet {
-		  margin-bottom: 32px;
-		  background: rgba(28, 35, 44, 0.05);
-		  border: 1px solid var(--muted-color);
-		  border-radius: 12px;
-		  padding: 20px;
-        
-        .FieldSet-label {
-          font-size: 16px;
-          font-weight: 700;
-          padding-bottom: 12px;
-          border-bottom: 1px solid var(--muted-color);
-          display: flex;
-          align-items: center;
-          gap: 10px;
-			
-			i {
-			font-size: 18px;
-			width: 28px;
-			height: 28px;
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			background: rgba(77, 105, 142, 0.08);
-			border-radius: 8px;
-			color: #4d698e;
-			flex-shrink: 0;
-			}
-          }
-        
-        .Form-group {
-          padding: 10px 0 10px 0;
-          
-          label {
-            display: block;
-            font-weight: 600;
-            color: var(--text-color);
-            margin-bottom: 8px;
-            font-size: 14px;
-          }
-          
-          .helpText {
-            font-size: 12px;
-            color: var(--muted-color);
-            margin-top: 6px;
-            line-height: 1.5;
-            padding-left: 10px;
-            border-left: 2px solid fade(#667c99, 50%);
-          }
-          
-          input.FormControl,
-          select.FormControl {
-            padding: 8px;
-            border: 1px solid fade(#667c99, 50%);
-            border-radius: 8px;
-            font-size: 14px;
-            transition: border-color 180ms ease;
-            background: var(--body-bg);
-            
-            &:focus {
-              border-color: #4d698e;
-              outline: none;
-              box-shadow: 0 0 0 3px fade(#3273dc, 10%);
-            }
-          }
-          
-          textarea.FormControl {
-            padding: 8px;
-            border: 1px solid fade(#667c99, 50%);
-            border-radius: 8px;
-            font-size: 14px;
-            transition: border-color 180ms ease;
-            background: var(--body-bg);
-            
-            &:focus {
-              border-color: #4d698e;
-              outline: none;
-              box-shadow: 0 0 0 3px fade(#3273dc, 10%);
-            }
-          }
-        }
-      }
+.huseyinfiliz-modern-footer-Page {
+  .ModernFooter-tabContent {
+    padding: 16px 0;
+
+    .container {
+      padding: 0;
+      width: auto;
+      max-width: none;
     }
   }
-}
 
-@media @tablet {
-  .huseyinfiliz-modern-footer-Page .ExtensionPage-body {
-    .SettingsPage {
-	max-width: 768px;
+  .ModernFooter-section {
+    margin-bottom: 24px;
+    background: var(--control-bg);
+    border: 1px solid var(--muted-more-color);
+    border-radius: 12px;
+    padding: 20px;
+
+    .FieldSet-label {
+      margin: 0 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--muted-more-color);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      i {
+        font-size: 16px;
+        width: 28px;
+        height: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--body-bg);
+        border-radius: 8px;
+        color: var(--primary-color);
+        flex-shrink: 0;
+      }
+    }
+
+    .Form-group {
+      padding: 8px 0;
+
+      label {
+        display: block;
+        font-weight: 600;
+        color: var(--text-color);
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+
+      .Checkbox--switch {
+        display: inline-block;
+        font-weight: 500;
+        margin-bottom: 0;
+      }
+
+      .helpText {
+        font-size: 12px;
+        color: var(--muted-color);
+        margin-top: 6px;
+        line-height: 1.5;
+        padding-inline-start: 10px;
+        border-inline-start: 2px solid var(--muted-more-color);
+      }
+
+      .IconInput {
+        width: 100%;
+        max-width: 400px;
+      }
+
+      input.FormControl,
+      select.FormControl,
+      textarea.FormControl {
+        padding: 8px 10px;
+        border: 1px solid var(--muted-more-color);
+        border-radius: 8px;
+        font-size: 14px;
+        transition: border-color 180ms ease, box-shadow 180ms ease;
+        background: var(--body-bg);
+        color: var(--text-color);
+
+        &:focus {
+          border-color: var(--primary-color);
+          outline: none;
+          box-shadow: 0 0 0 2px var(--primary-color);
+        }
+      }
     }
   }
 }
