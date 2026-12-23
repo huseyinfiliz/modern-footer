@@ -28,6 +28,16 @@ jobs:
           cd js
           yarn install --frozen-lockfile
 
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, curl, libxml, mbstring, zip, gd
+          tools: composer:v2
+
+      - name: Install Composer dependencies for core typings
+        run: composer install --no-dev --prefer-dist --no-interaction --no-progress
+
       - name: Check typings
         run: |
           cd js
