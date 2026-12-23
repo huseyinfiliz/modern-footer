@@ -18,6 +18,6 @@ return [
 
     new Extend\Locales(__DIR__ . '/resources/locale'),
 
-    // Forum'a settings expose etme
+    // Expose footer settings to the forum frontend
     ForumAttributes::extend(),
 ];
