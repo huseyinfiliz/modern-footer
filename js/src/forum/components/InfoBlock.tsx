@@ -1,14 +1,15 @@
 import app from 'flarum/forum/app';
 import Component from 'flarum/common/Component';
+import type Mithril from 'mithril';
 import SocialButtons from './SocialButtons';
 
 export default class InfoBlock extends Component {
-  view() {
-    const titleContent = app.forum.attribute('modern-footer.title-1')?.trim();
-    const rightText = app.forum.attribute('modern-footer.right-text');
+  view(): Mithril.Children {
+    const titleContent = (app.forum.attribute('modern-footer.title-1') as string | undefined)?.trim();
+    const rightText = app.forum.attribute('modern-footer.right-text') as string | undefined;
 
     return (
-      <div class="foo-left">
+      <div className="foo-left">
         <div>
           {titleContent ? (
             titleContent.startsWith('http') ? (

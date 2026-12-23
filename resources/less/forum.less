@@ -41,7 +41,7 @@
   }
 
   ul {
-    padding-left: 0;
+    padding-inline-start: 0;
     list-style: none;
   }
 
@@ -81,15 +81,18 @@
     }
   }
   
-  // Dark mode için ayrı kural
-  [data-theme="dark"] & .foo-bottom,
-  [data-theme="dark_high_contrast"] & .foo-bottom {
+  // Dark mode override for the bottom bar
+  [data-theme^='dark'] & .foo-bottom {
     background: var(--button-color);
   }
 
   .Social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background-color: var(--button-color);
     margin: 3px;
+    text-decoration: none;
 
     i {
       color: var(--body-bg-light);
@@ -99,6 +102,8 @@
     &:active,
     &:focus {
       background-color: var(--muted-color-light);
+      font-weight: normal;
+      text-decoration: none;
     }
   }
 
