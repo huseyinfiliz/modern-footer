@@ -1,45 +1,24 @@
-# Composer
-/vendor/
-composer.lock
+<?php
 
-# PHPUnit
-.phpunit.cache/
-coverage/
-.phpunit.result.cache
+declare(strict_types=1);
 
-# PHPStan
-.phpstan/
-phpstan.neon.dist
+$finder = PhpCsFixer\Finder::create()
+    ->in([
+        __DIR__ . '/src',
+        __DIR__ . '/tests',
+    ])
+    ->append([
+        __DIR__ . '/extend.php',
+    ]);
 
-# PHP-CS-Fixer
-.php-cs-fixer.cache
-.php_cs.cache
-
-# Node.js
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Build output
-/js/dist/
-*.map
-
-# IDE
-/.idea/
-/.vscode/
-*.swp
-*.swo
-*~
-.DS_Store
-
-# OS
-Thumbs.db
-.directory
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*.local
+return (new PhpCsFixer\Config())
+    ->setRiskyAllowed(false)
+    ->setRules([
+        '@PSR12' => true,
+        'array_syntax' => ['syntax' => 'short'],
+        'no_unused_imports' => true,
+        'ordered_imports' => ['sort_algorithm' => 'alpha'],
+        'single_quote' => true,
+        'trailing_comma_in_multiline' => ['elements' => ['arrays']],
+    ])
+    ->setFinder($finder);

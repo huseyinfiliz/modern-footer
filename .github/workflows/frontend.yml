@@ -19,7 +19,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '22'
           cache: 'yarn'
           cache-dependency-path: js/yarn.lock
 
@@ -27,6 +27,11 @@ jobs:
         run: |
           cd js
           yarn install --frozen-lockfile
+
+      - name: Check typings
+        run: |
+          cd js
+          yarn check-typings
 
       - name: Build frontend
         run: |
