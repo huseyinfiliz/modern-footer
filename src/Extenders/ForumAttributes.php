@@ -44,7 +44,6 @@ class ForumAttributes
             }
         );
 
-
         for ($i = 1; $i <= 24; $i++) {
             $settings
                 ->serializeToForum("modern-footer.text-{$i}", "modern-footer.text-{$i}")

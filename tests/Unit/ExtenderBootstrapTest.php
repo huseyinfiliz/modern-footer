@@ -15,6 +15,7 @@ namespace huseyinfiliz\ModernFooter\Tests\Unit;
 
 use Flarum\Extend;
 use PHPUnit\Framework\TestCase;
+use ReflectionClass;
 
 class ExtenderBootstrapTest extends TestCase
 {
@@ -39,7 +40,7 @@ class ExtenderBootstrapTest extends TestCase
 
         foreach ($extenders as $extender) {
             if ($extender instanceof Extend\Frontend) {
-                $reflection = new \ReflectionClass($extender);
+                $reflection = new ReflectionClass($extender);
                 $property = $reflection->getProperty('frontend');
                 $property->setAccessible(true);
                 $frontendName = $property->getValue($extender);
